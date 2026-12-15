@@ -63,6 +63,21 @@ def ajouter(REPAS, aliment, grammes):
 
     return True
 
+app = ctk.CTk() # Création de la fenêtre principal the l'application avec la classe CTk
+app.title("food-management") # La méthode ".title" affecte comme titre de la fenêtre la chaine de caractère en paramètre
+app.geometry("1200x1000") # La géométrie de l'application correspond à la taille de la fenêtre en pixel (LARGEURxHAUTEUR)
+app.configure(fg_color="#6B8E78") # La méthode "configure" permet de configurer l'application, ici on modifie la couleur de la fenêtre pour un vert pale
+
+app.grid_columnconfigure(0, weight=1)
+app.grid_rowconfigure(0, weight=1)
+
+frame = ctk.CTkFrame(app)
+frame.grid(row=0, column=0, padx=20, pady=20, sticky="nsew")
+frame.grid_columnconfigure((0, 1), weight=1)
+
+app.mainloop() # Démarre l'application
+
+
 def main():
     '''Fonction principal où sera éxécuté l'essentiel du code'''
     pass
