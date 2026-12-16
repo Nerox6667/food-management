@@ -1,7 +1,7 @@
 import customtkinter as ctk
 
 # Configuration générale
-def create_app(repas):
+def create_app(REPAS):
     '''Crée et configure la fenêtre principale'''
 
     app = ctk.CTk() # Création de la fenêtre principal de l'application avec la classe CTk, on utilisera "app." pour ajouter les widgets à la fenêtre
@@ -14,12 +14,12 @@ def create_app(repas):
     app.grid_columnconfigure(1, weight=1) # La colonne 1 (principale) prend tout l'espace restant
 
     général = créer_contenu_principal(app)
-    créer_side_bar(app, général, repas)
+    créer_side_bar(app, général, REPAS)
     
     return app
 
 # Construction des parties de l'app
-def créer_side_bar(app, général, repas):
+def créer_side_bar(app, général, REPAS):
     '''Créer la barre latérale et ses boutons'''
 
     app.side_bar = ctk.CTkFrame(app, width=200, corner_radius=0) # Création de la barre latérale qui permet de se déplacer entre les différents onglets de l'application à l'aide d'un cadre : "CTkFrame". On lui attribue 3 paramètre : sa dépendence "app", un largeur de 200px et finalement on définie l'arrondissement des bords frame
@@ -102,12 +102,12 @@ def créer_contenu_principal(app):
     app.liste_repas.grid(column=1, row=0, sticky="nw", pady=20, padx=30)
 
 # Action utilisateur
-def ajouter_depuis_interface(repas, aliment, grammes, affichage):
+def ajouter_depuis_interface(REPAS, aliment, grammes, affichage):
     pass
 
-def vider_repas_depuis_interface(repas, affichage):
+def vider_repas_depuis_interface(REPAS, affichage):
     pass
 
 # Mise à jour du contenu
-def actualiser_affichage(repas, affichage):
+def actualiser_affichage(REPAS, affichage):
     pass
