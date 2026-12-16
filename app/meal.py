@@ -1,7 +1,4 @@
-from data import ALIMENTS
-
-# Repas -> liste de tuples (aliment, grammes)
-REPAS = [] # La liste du repas est par défaut vide car l'utilisateur n'a encore rien ajouté à son repas
+from .data import ALIMENTS
 
 def ajouter(REPAS, aliment, grammes):
     '''Cette fonction vérifie si l'aliment et sa masse sont valides puis ajoute à la liste "repas" un tuple qui contient l'aliment et sa quantité en grammes'''
